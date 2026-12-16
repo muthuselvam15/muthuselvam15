@@ -195,8 +195,12 @@ September 2024 – August 2028
 
 ### Contribution Activity
 
+The contribution graph is available directly on GitHub, where it is rendered from your live contribution history.
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muthuselvam15&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph"/>
+  <a href="https://github.com/muthuselvam15">
+    <img src="https://img.shields.io/badge/View%20GitHub%20Contribution%20History-181717?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub contribution history"/>
+  </a>
 </p>
 
 <p align="center">
