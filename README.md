@@ -181,29 +181,22 @@ September 2024 – August 2028
   <img src="https://img.shields.io/github/stars/muthuselvam15?affiliations=OWNER%2CCOLLABORATOR&label=TOTAL%20STARS&style=for-the-badge&color=7c3aed" alt="GitHub stars"/>
 </p>
 
-### Contribution Highlights
+### Language Breakdown
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=muthuselvam15&theme=algolia&no-frame=true&no-bg=true&column=6&margin-w=10" width="100%" alt="GitHub achievement trophies"/>
-</p>
-
-### Performance Overview
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=muthuselvam15&show_icons=true&count_private=true&include_all_commits=true&rank_icon=percentile&theme=algolia&hide_border=true&border_radius=12&custom_title=GitHub%20Activity" width="49%" alt="GitHub activity statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muthuselvam15&layout=donut-vertical&langs_count=6&theme=algolia&hide_border=true&border_radius=12&custom_title=Languages%20Used" width="38%" alt="Most used programming languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muthuselvam15&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&cache_seconds=86400" width="65%" alt="Most used repository languages"/>
 </p>
 
 ### Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=muthuselvam15&theme=algolia&hide_border=true&border_radius=12&date_format=M%20j%5B%2C%20Y%5D" width="78%" alt="GitHub contribution streak"/>
+  <img src="https://streak-stats.demolab.com?user=muthuselvam15&theme=tokyonight&hide_border=true&border_radius=12" width="78%" alt="GitHub contribution streak"/>
 </p>
 
 ### Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muthuselvam15&bg_color=0b1220&color=38bdf8&line=6366f1&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Timeline" width="100%" alt="GitHub contribution activity graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muthuselvam15&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph"/>
 </p>
 
 <p align="center">
