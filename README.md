@@ -1,83 +1,146 @@
-# Muthu Selvam R
+<!-- ===================== HERO ===================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=220&section=header&text=MUTHU%20SELVAM%20R&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20MACHINE%20LEARNING%20%7C%20GENERATIVE%20AI&descAlignY=60&descSize=15" width="100%" alt="Muthu Selvam R profile banner"/>
+</p>
 
-### Data Science | Machine Learning | Generative AI
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=780&lines=Building+practical+AI+applications;Exploring+Machine+Learning+%26+Generative+AI;Turning+data+into+useful+insights" alt="Typing introduction"/>
+</p>
 
-Computer Science and Engineering student interested in building practical AI applications, machine learning systems, and data-driven solutions.
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/muthuselvam15-a22b8a339"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:muthuselvam.ramesh1234@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/muthuselvam15"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/muthuselvam15-a22b8a339"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:muthuselvam.ramesh1234@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/muthuselvam15"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
 ---
 
 ## About Me
 
-I am pursuing a B.E. in Computer Science and Engineering at AAA College of Engineering and Technology. My interests include machine learning, generative AI, natural language processing, data analytics, and intelligent application development.
+<table>
+<tr>
+<td width="62%" valign="top">
 
-- Interested in developing practical AI and data-driven applications.
-- Experienced with Python-based workflows, data preprocessing, and model development.
-- Exploring RAG systems, local LLM integration, and engineering visualization.
+I’m a Computer Science and Engineering student at **AAA College of Engineering and Technology**, interested in building practical solutions with **Machine Learning, Generative AI, and Data Science**.
 
-## Technical Skills
+- Developing AI-powered applications and retrieval-based systems.
+- Exploring machine learning workflows, data analysis, and visualization.
+- Interested in connecting software engineering with real-world problems.
 
-| Area | Technologies |
-|---|---|
-| Programming | Python, Java, C, SQL |
-| AI & Machine Learning | Machine Learning, PyTorch, Scikit-learn, OpenCV, CNNs |
-| Generative AI | LLMs, RAG, NLP, Ollama, Gemma, EmbeddingGemma |
-| Data Analytics | Pandas, NumPy, Power BI, Statistical Analysis, Data Visualization |
-| Visualization | Matplotlib, Seaborn |
-| Development & Tools | React, FastAPI, Streamlit, Three.js, Git, GitHub, Blender, MATLAB |
+</td>
+<td width="38%" valign="top">
 
-## Featured Projects
+| Profile | Details |
+|:--|:--|
+| Degree | B.E. Computer Science and Engineering |
+| CGPA | **7.67** |
+| Graduation | 2028 |
+| Focus | AI / ML & Data Science |
+| Location | Tamil Nadu, India |
 
-### AEROTWIN — 3D Scaffolding
+</td>
+</tr>
+</table>
 
-Contributing to the 3D scaffolding component of an engineering digital-twin project, focused on turbine visualization and supporting PINN data preparation.
+## Technology Stack
 
-- Built an interactive 3D turbine rotor with six curved blades.
-- Implemented automatic rotation with start, stop, and reset controls.
-- Added adjustable rotation speed and live RPM display.
-- Generated and validated PINN collocation points using Python.
+### Programming
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+</p>
 
-**Technologies:** React, Three.js, React Three Fiber, Drei, Python, NumPy, Pandas, Matplotlib
+### AI, Machine Learning & Data
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+</p>
 
-[View AEROTWIN 3D Scaffolding Repository](https://github.com/muthuselvam15/AeroTwin-3D-Scaffolding)
-
-### Grounded Student Helpdesk
-
-Built a retrieval-augmented student helpdesk that uses a local policy knowledge base to provide grounded answers and route unanswered queries into support tickets.
-
-- Integrated Ollama with Gemma and EmbeddingGemma.
-- Implemented semantic retrieval over institutional policy information.
-- Developed a Streamlit interface for student queries.
-
-**Technologies:** Python, Ollama, Gemma, EmbeddingGemma, RAG, NumPy, Streamlit
-
-### AutoPatch AI — AI-Assisted Code Analysis
-
-Developing a system to analyze source programs, identify coding errors, and assist debugging across programming languages.
-
-**Focus:** Source-code analysis, error identification, debugging assistance
-
-### ProfitIQ — Data-Driven Sales Analytics
-
-Developed a sales analytics project to present business data through an interactive dashboard and visual reports.
-
-**Focus:** Data analysis, business insights, dashboarding, data visualization
+### Development & Tools
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js"/>
+  <img src="https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+</p>
 
 ---
 
-## Internship Experience
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### AEROTWIN — 3D Scaffolding
+**Engineering Digital Twin**
+
+Building an interactive 3D turbine visualization and contributing to PINN data preparation.
+
+- 3D turbine rotor with six curved blades.
+- Rotation controls, adjustable speed, and live RPM.
+- Collocation point generation and validation.
+
+**Stack:** React · Three.js · R3F · Drei · Python · NumPy
+
+[↗ View repository](https://github.com/muthuselvam15/AeroTwin-3D-Scaffolding)
+
+</td>
+<td width="50%" valign="top">
+
+### Grounded Student Helpdesk
+**RAG-Based University Assistant**
+
+Built a student helpdesk that retrieves institutional policy information and generates grounded responses.
+
+- Local LLM integration with Ollama and Gemma.
+- Semantic retrieval using EmbeddingGemma.
+- Streamlit interface and unanswered-query routing.
+
+**Stack:** Python · Ollama · Gemma · RAG · NumPy · Streamlit
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### AutoPatch AI
+**AI-Assisted Code Analysis**
+
+Developing a system to analyze source programs, identify coding errors, and assist debugging across programming languages.
+
+**Focus:** Source-code analysis · Error identification · Debugging assistance
+
+</td>
+<td width="50%" valign="top">
+
+### ProfitIQ
+**Data-Driven Sales Analytics**
+
+Sales analytics project presenting business data through an interactive dashboard and visual reports.
+
+**Focus:** Data analysis · Business insights · Dashboarding · Visualization
+
+</td>
+</tr>
+</table>
+
+---
+
+## Experience
 
 ### Data Associate L1 — Infotact Solutions
 **25 November 2026 – 25 February 2027 | Remote**
 
-**Domain:** Data Science and Machine Learning
-
-Currently undertaking an internship involving data collection, cleaning, preprocessing, exploratory data analysis, visualization, machine learning model development, evaluation, and optimization.
+Internship domain: **Data Science and Machine Learning**.
 
 ### Machine Learning Intern — GradTwin, Chennai
 **June 2026 | 1 month**
@@ -87,9 +150,7 @@ Worked with Python-based machine learning workflows, including data preprocessin
 ### Data Science Intern — Prodigy InfoTech
 **December 2025 – January 2026 | 2 months**
 
-Completed structured internship tasks focused on applying Python and data analysis techniques to practical problem statements.
-
----
+Completed structured internship tasks applying Python and data analysis techniques to practical problem statements.
 
 ## Education
 
@@ -112,15 +173,20 @@ September 2024 – August 2028
 
 ---
 
-## GitHub Overview
+## GitHub Dashboard
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=muthuselvam15&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muthuselvam15&layout=compact&theme=github_dark&hide_border=true" alt="Top languages">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=muthuselvam15&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub stats"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muthuselvam15&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+</p>
+<p align="center">
+  <img width="72%" src="https://streak-stats.demolab.com?user=muthuselvam15&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
+<p align="center">
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=muthuselvam15&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=muthuselvam15&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=120&section=footer" width="100%" alt="Footer banner"/>
 </p>
-
-<p align="center"><strong>Learn continuously. Build thoughtfully. Solve real-world problems.</strong></p>
+<p align="center"><b>Learn continuously · Build thoughtfully · Create impact</b></p>
