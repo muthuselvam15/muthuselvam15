@@ -1,184 +1,126 @@
-<!--
-  Fill in the stack + one-line metric for each project in the table below —
-  you gave me the names (GridAgent, AutoETL, AutopatchAI) but not the
-  tech stack or outcome, so those are left as bracketed prompts.
--->
+# Muthu Selvam R
 
-<!-- ===================== HERO BANNER ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Muthu%20Selvam%20R&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Data%20Science%20%26%20Analytics%20%7C%20Aspiring%20ML%20Engineer&descAlignY=62&descSize=16" width="100%"/>
-</p>
+### Data Science | Machine Learning | Generative AI
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/muthuselvam15-a22b8a339">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:muthuselvam.ramesh1234@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/>
-  </a>
-  <img src="https://img.shields.io/badge/Location-Rajapalaiyam,_Tamil_Nadu-70A5FD?style=flat-square&logo=googlemaps&logoColor=white"/>
-  <img src="https://komarev.com/ghpvc/?username=muthuselvam15&label=Profile%20Views&color=70A5FD&style=flat-square"/>
-</p>
+Computer Science and Engineering student interested in building practical AI applications, machine learning systems, and data-driven solutions.
 
-<!-- ===================== TYPING HEADER ===================== -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=800&lines=Turning+Data+Into+Decisions;Machine+Learning+%7C+NLP+%7C+Computer+Vision;Python+%C2%B7+SQL+%C2%B7+PyTorch+%C2%B7+Power+BI;Pre-Final+Year+CSE+Student+%28Class+of+%2728%29" alt="Typing SVG"/>
-</p>
-
-<!-- ===================== ABOUT ME ===================== -->
-<img align="right" width="360" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
-
-```python
-class MuthuSelvamR:
-    def __init__(self):
-        self.name       = "Muthu Selvam R"
-        self.location   = "Rajapalaiyam, Tamil Nadu, India"
-        self.education  = "B.E. Computer Science, AAA College of Engineering & Technology"
-        self.grad_year  = 2028
-        self.cgpa       = 7.5
-
-        self.stack = {
-            "languages":    ["Python", "SQL"],
-            "ml_dl":        ["PyTorch", "OpenCV", "CNNs"],
-            "focus_areas":  ["Machine Learning", "NLP", "Data Science",
-                              "Statistical Analysis", "Data Visualization"],
-            "tools":        ["Power BI", "Generative AI / LLMs"]
-        }
-
-        self.currently_learning = ["MLOps", "LLM-powered data workflows", "Advanced NLP"]
-
-    def motto(self):
-        return "Learn deeply. Ship often. Iterate always."
-
-
-me = MuthuSelvamR()
-print(me.motto())
-```
-
-<br clear="right"/>
-
----
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CNNs-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NLP-4B8BBE?style=flat-square&logo=googlecloud&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Generative_AI-412991?style=flat-square&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Statistical_Analysis-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<p align="left">
+  <a href="https://www.linkedin.com/in/muthuselvam15-a22b8a339"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:muthuselvam.ramesh1234@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/muthuselvam15"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## About Me
 
-<div align="center">
-  <a href="https://github.com/muthuselvam15">
-    <img height="175em" src="https://github-readme-stats.vercel.app/api?username=muthuselvam15&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
-  </a>
-  <a href="https://github.com/muthuselvam15">
-    <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muthuselvam15&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
-  </a>
-</div>
+I am pursuing a B.E. in Computer Science and Engineering at AAA College of Engineering and Technology. My interests include machine learning, generative AI, natural language processing, data analytics, and intelligent application development.
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=muthuselvam15&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10"/>
-</div>
+- Interested in developing practical AI and data-driven applications.
+- Experienced with Python-based workflows, data preprocessing, and model development.
+- Exploring RAG systems, local LLM integration, and engineering visualization.
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muthuselvam15&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"/>
-</div>
+## Technical Skills
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=muthuselvam15&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4"/>
-</div>
+| Area | Technologies |
+|---|---|
+| Programming | Python, Java, C, SQL |
+| AI & Machine Learning | Machine Learning, PyTorch, Scikit-learn, OpenCV, CNNs |
+| Generative AI | LLMs, RAG, NLP, Ollama, Gemma, EmbeddingGemma |
+| Data Analytics | Pandas, NumPy, Power BI, Statistical Analysis, Data Visualization |
+| Visualization | Matplotlib, Seaborn |
+| Development & Tools | React, FastAPI, Streamlit, Three.js, Git, GitHub, Blender, MATLAB |
 
----
+## Featured Projects
 
-## 💼 Work Experience
+### AEROTWIN — 3D Scaffolding
 
-<details open>
-<summary><b>Gradtwin — Machine Learning Intern</b> · June 2026 (1 month) · Chennai</summary>
-<br/>
+Contributing to the 3D scaffolding component of an engineering digital-twin project, focused on turbine visualization and supporting PINN data preparation.
 
-> `Python` `Machine Learning` `Data Preprocessing` `Feature Engineering` `Model Evaluation`
+- Built an interactive 3D turbine rotor with six curved blades.
+- Implemented automatic rotation with start, stop, and reset controls.
+- Added adjustable rotation speed and live RPM display.
+- Generated and validated PINN collocation points using Python.
 
-- Built end-to-end ML pipelines covering data preprocessing, feature engineering, model training, and evaluation
-- Strengthened analytical thinking and problem-solving through hands-on model development
-- Applied data visualization techniques to communicate model behavior and results to the team
-- Translated core ML fundamentals into a practical, production-adjacent workflow
+**Technologies:** React, Three.js, React Three Fiber, Drei, Python, NumPy, Pandas, Matplotlib
 
-</details>
+[View AEROTWIN 3D Scaffolding Repository](https://github.com/muthuselvam15/AeroTwin-3D-Scaffolding)
 
-<details>
-<summary><b>Prodigy InfoTech — Data Science Intern</b> · Dec 2025 – Jan 2026 (2 months)</summary>
-<br/>
+### Grounded Student Helpdesk
 
-> `Data Science` `Python` `Data Analysis`
+Built a retrieval-augmented student helpdesk that uses a local policy knowledge base to provide grounded answers and route unanswered queries into support tickets.
 
-- Applied core data science techniques on real-world datasets as part of a structured internship program
-- [ADD: specific task/dataset — e.g. built a classification model, cleaned and analyzed a customer dataset]
-- [ADD: a measurable outcome — accuracy, insight delivered, or report produced]
+- Integrated Ollama with Gemma and EmbeddingGemma.
+- Implemented semantic retrieval over institutional policy information.
+- Developed a Streamlit interface for student queries.
 
-</details>
+**Technologies:** Python, Ollama, Gemma, EmbeddingGemma, RAG, NumPy, Streamlit
 
----
+### AutoPatch AI — AI-Assisted Code Analysis
 
-## 🚀 Featured Projects
+Developing a system to analyze source programs, identify coding errors, and assist debugging across programming languages.
 
-<div align="center">
+**Focus:** Source-code analysis, error identification, debugging assistance
 
-| Project | Stack | Highlights |
-|---|---|---|
-| **[GridAgent](https://github.com/muthuselvam15/GridAgent)** | `[ADD stack — e.g. Python, PyTorch]` | `[ADD one-line description + a metric, e.g. "multi-agent system for grid optimization, reduced X by Y%"]` |
-| **[AutoETL](https://github.com/muthuselvam15/AutoETL)** | `[ADD stack — e.g. Python, SQL, Pandas]` | `[ADD one-line description + a metric, e.g. "automated ETL pipeline processing N records with X% fewer manual steps"]` |
-| **[AutopatchAI](https://github.com/muthuselvam15/AutopatchAI)** | `[ADD stack — e.g. Python, ML]` | `[ADD one-line description + a metric, e.g. "AI-assisted patch/bug-fix suggestion tool, X% accuracy on test set"]` |
+### ProfitIQ — Data-Driven Sales Analytics
 
-</div>
+Developed a sales analytics project to present business data through an interactive dashboard and visual reports.
 
-> 💡 Update each repo link and fill in the stack + metric — a specific number (accuracy, speed-up, dataset size) makes each row far more convincing to recruiters than a description alone.
+**Focus:** Data analysis, business insights, dashboarding, data visualization
 
 ---
 
-## 🏆 Achievements & Certifications
+## Internship Experience
 
-<div align="center">
+### Data Associate L1 — Infotact Solutions
+**25 November 2026 – 25 February 2027 | Remote**
 
-| 🏅 | Achievement | Details |
-|---|---|---|
-| 💻 | LeetCode Global Rank | **1,644,526** |
-| 🔥 | LeetCode 50 Days Badge | Earned — **2026** |
-| 📜 | Generative AI Essentials | Certified — *Using LLMs to Work with Data* |
-| 📜 | Data Analysis and Processing in MATLAB | Certified |
+**Domain:** Data Science and Machine Learning
 
-</div>
+Currently undertaking an internship involving data collection, cleaning, preprocessing, exploratory data analysis, visualization, machine learning model development, evaluation, and optimization.
+
+### Machine Learning Intern — GradTwin, Chennai
+**June 2026 | 1 month**
+
+Worked with Python-based machine learning workflows, including data preprocessing, feature engineering, model training, and evaluation.
+
+### Data Science Intern — Prodigy InfoTech
+**December 2025 – January 2026 | 2 months**
+
+Completed structured internship tasks focused on applying Python and data analysis techniques to practical problem statements.
 
 ---
 
-## 🎓 Education
+## Education
 
-<div align="center">
+**B.E. Computer Science and Engineering**  
+AAA College of Engineering and Technology  
+September 2024 – August 2028  
+**CGPA: 7.67**
 
-| Degree | Institution | Year | CGPA |
-|---|---|---|---|
-| B.E. Computer Science | AAA College of Engineering and Technology | 2024 – 2028 | **7.5** |
+## Certifications
 
-</div>
+- Generative AI Essentials: Using LLMs to Work with Data
+- Data Analysis and Processing in MATLAB
 
-### 📚 Currently Learning
+## Currently Exploring
 
-```
-🤖 Generative AI    → LLMs for data & automation workflows
-⚙️  MLOps            → Model deployment & monitoring
-🧠 Advanced NLP     → Transformer-based architectures
-📊 Applied Stats    → Deeper statistical modeling for ML
-```
+- Large Language Models and Retrieval-Augmented Generation
+- Machine Learning Engineering and model deployment
+- Scientific Machine Learning
+- Natural Language Processing and Computer Vision
+
+---
+
+## GitHub Overview
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=muthuselvam15&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muthuselvam15&layout=compact&theme=github_dark&hide_border=true" alt="Top languages">
 </p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=muthuselvam15&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
+</p>
+
+<p align="center"><strong>Learn continuously. Build thoughtfully. Solve real-world problems.</strong></p>
