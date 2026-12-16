@@ -17,30 +17,25 @@
 
 ## About Me
 
-<table>
-<tr>
-<td width="62%" valign="top">
+<p align="center">
+  <em>Curious about intelligent systems. Focused on building things that work.</em>
+</p>
 
-I’m a Computer Science and Engineering student at **AAA College of Engineering and Technology**, interested in building practical solutions with **Machine Learning, Generative AI, and Data Science**.
+<p align="center">
+  I enjoy turning ideas into practical software — from experimenting with machine learning models to building applications powered by large language models. My interests sit at the intersection of <strong>AI, data, and software development</strong>.
+</p>
 
-- Developing AI-powered applications and retrieval-based systems.
-- Exploring machine learning workflows, data analysis, and visualization.
-- Interested in connecting software engineering with real-world problems.
+<p align="center">
+  <img src="https://img.shields.io/badge/01-Machine%20Learning-2563eb?style=flat-square" alt="Machine Learning"/>
+  <img src="https://img.shields.io/badge/02-Generative%20AI-0891b2?style=flat-square" alt="Generative AI"/>
+  <img src="https://img.shields.io/badge/03-Data%20Science-7c3aed?style=flat-square" alt="Data Science"/>
+</p>
 
-</td>
-<td width="38%" valign="top">
-
-| Profile | Details |
-|:--|:--|
-| Degree | B.E. Computer Science and Engineering |
-| CGPA | **7.67** |
-| Graduation | 2028 |
-| Focus | AI / ML & Data Science |
-| Location | Tamil Nadu, India |
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <strong>B.E. Computer Science and Engineering</strong> &nbsp;·&nbsp; AAA College of Engineering and Technology
+  <br/>
+  <sub>CGPA 7.67 &nbsp; | &nbsp; Expected graduation: 2028 &nbsp; | &nbsp; Tamil Nadu, India</sub>
+</p>
 
 ## Technology Stack
 
